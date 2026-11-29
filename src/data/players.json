@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "fullName": "Adahy Álvarez Rodrigo",
+    "nickname": "Buzzzball",
+    "description": "Zurdita de oro, velocidad que ni el Correcaminos y su única condición para ganar es que después haya fiesta, sino no le interesa",
+    "number": 11,
+    "position": "Extremo",
+    "goals": 3,
+    "assists": 2,
+    "image": "/images/players/adahy.jpeg"
+  },
+  {
+    "id": 2,
+    "fullName": "Daniel Pot Perez",
+    "nickname": "Api",
+    "description": "Calidad, recorrido y desborde para el equipo. Todo eso es lo que le falta",
+    "number": 6,
+    "position": "Mediocentro / Extremo",
+    "goals": 0,
+    "assists": 0,
+    "image": "/images/players/api.jpeg"
+  },
+  {
+    "id": 3,
+    "fullName": "Dario de Julian Mesa",
+    "nickname": "",
+    "description": "Dorsal con personalidad y su calidad lista para demostrarse incluso a él mismo, por lo menos es buen chaval",
+    "number": 77,
+    "position": "Defensa",
+    "goals": 0,
+    "assists": 0,
+    "image": "/images/players/dario.jpeg"
+  },
+  {
+    "id": 4,
+    "fullName": "Elian Alfaro Herrero",
+    "nickname": "Espartaco",
+    "description": "Carácter, defensa y compromiso por el equipo",
+    "number": 12,
+    "position": "Defensa",
+    "goals": 0,
+    "assists": 0,
+    "image": "/images/players/elian.jpeg"
+  },
+  {
+    "id": 5,
+    "fullName": "Marcos Muñoz",
+    "nickname": "",
+    "description": "Controlador del tiempo, dueño del ritmo y encargado de poner orden sobre el césped cuando nuestros jugadores no se encuentren en el verde",
+    "number": 14,
+    "position": "Mediocentro",
+    "goals": 0,
+    "assists": 0,
+    "image": "/images/players/marcos.jpeg"
+  },
+  {
+    "id": 6,
+    "fullName": "Hugo Munarriz Pimentel",
+    "nickname": "Danyparker · Narriz",
+    "description": "El guante de oro, reflejos felinos y una especialidad: si hay mujeres en la grada, se para más aún. La torre, el gigante, el bicho.",
+    "number": 13,
+    "position": "Portero",
+    "goals": 0,
+    "assists": 1,
+    "image": "/images/players/narriz.jpeg"
+  },
+  {
+    "id": 7,
+    "fullName": "Daniel Ferrandez Mostacero",
+    "nickname": "Pajaroto",
+    "description": "Siente los colores como uno más, que tiemble la liga porque si el Real Madrid tiene al pajarito Valverde nosotros tenemos el nivel superior, Pajaroto",
+    "number": 5,
+    "position": "Defensa",
+    "goals": 0,
+    "assists": 0,
+    "image": "/images/players/pajaroto.jpeg"
+  },
+  {
+    "id": 8,
+    "fullName": "Marcos Regaño Abellán",
+    "nickname": "Chino",
+    "description": "Un delantero con gol, movilidad (mentira) y ese instinto para aparecer donde tiene que aparecer a lo CR7 (de Beijing).",
+    "number": 7,
+    "position": "Delantero",
+    "goals": 2,
+    "assists": 0,
+    "image": "/images/players/chino.jpeg"
+  },
+  {
+    "id": 9,
+    "fullName": "Sergio Casado Giménez",
+    "nickname": "Rexus · Vaquilla",
+    "description": "El dictador ha llegado de la mano de su liderazgo(dictadura pura y dura), contundencia (no le lleves la contraria o no lo cuentas) y compromiso…",
+    "number": 17,
+    "position": "Defensa",
+    "goals": 0,
+    "assists": 0,
+    "image": "/images/players/rexus.jpeg"
+  }
+]
