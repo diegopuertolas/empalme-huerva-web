@@ -3,8 +3,9 @@
 .footer {
   width: 100%;
   margin-top: auto;
-  padding: 1rem;
-  border-top: 2px solid $secondary-color; 
+  padding: 1.25rem 1rem;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-top: 2px solid $secondary-color;
 
   &__container {
     display: flex;
@@ -23,10 +24,12 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    color: $white-neutral-color; 
+    color: $white-neutral-color;
+    transition: color 0.2s ease, transform 0.2s ease;
 
     &:hover {
       color: $secondary-color;
+      transform: translateY(-2px);
     }
   }
 
@@ -45,16 +48,16 @@
   &__copyright {
     margin: 0;
     font-family: $body-text-font;
-    font-size: 1rem;
-    color: $white-neutral-color;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.85);
     text-align: center;
   }
 
   @media (min-width: $breakpoint-desktop) {
-    padding: 1rem;
-  
+    padding: 1.25rem 2rem;
+
     &__container {
-      flex-direction: row-reverse; 
+      flex-direction: row-reverse;
       justify-content: space-around;
     }
   }
