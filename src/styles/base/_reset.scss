@@ -1,0 +1,28 @@
+@use './variables' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  font-family: $body-text-font;
+  color: $white-neutral-color;
+  background-color: $primary-color;
+  background-image: radial-gradient(circle at top center, #132d63 0%, $primary-color 55%, #06122a 100%);
+}

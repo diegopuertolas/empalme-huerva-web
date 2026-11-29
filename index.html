@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empalme del Huerva</title>
+  <link rel="icon" type="image/png" href="./public/images/empalme-huerva-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/index.scss">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header__nav">
+      <a href="#plantilla" class="btn">
+        Ir a Jugadores
+      </a>
+      <a href="#ultimo-resultado" class="btn">
+        Último partido
+      </a>
+    </div>
+    <div class="header__logo-container">
+      <img src="/public/images/empalme-huerva-logo.png" alt="Escudo Empalme del Huerva" class="header__logo">
+    </div>
+  </header>
+
+  <!-- Sección de información del club -->
+  <section class="club-info">
+    <div class="club-info__header">
+      <p class="club-info__motto">"Un pueblo, una peña, un mismo escudo."</p>
+    </div>
+
+    <p class="club-info__description">
+      Nacidos en María de Huerva, debutamos esta temporada 26-27 en el grupo 3 de 3ªB Domingo tarde (MLA Aragón)
+    </p>
+  </section>
+
+  <!-- Grid de Jugadores -->
+  <section id="plantilla" class="players-section">
+    <h2 class="players-section__title">Nuestros jugadores...</h2>
+
+    <div class="players-grid">
+      <a href="/jugador.html?id=1" class="players-grid__card">
+        <img class="players-grid__img" src="/images/players/adahy.jpeg" alt="Adahy Alvarez">
+      </a>
+      <a href="/jugador.html?id=2" class="players-grid__card">
+        <img class="players-grid__img" src="/images/players/api.jpeg" alt="Daniel Pot">
+      </a>
+      <a href="/jugador.html?id=3" class="players-grid__card">
+        <img class="players-grid__img" src="/images/players/dario.jpeg" alt="Dario">
+      </a>
+      <a href="/jugador.html?id=4" class="players-grid__card">
+        <img class="players-grid__img" src="/images/players/elian.jpeg" alt="Elian Alfaro">
+      </a>
+      <a href="/jugador.html?id=5" class="players-grid__card">
+        <img class="players-grid__img" src="/images/players/marcos.jpeg" alt="Marcos Muñoz">
+      </a>
+      <a href="/jugador.html?id=6" class="players-grid__card">
+        <img class="players-grid__img" src="/images/players/narriz.jpeg" alt="Hugo Munarriz">
+      </a>
+      <a href="/jugador.html?id=7" class="players-grid__card">
+        <img class="players-grid__img" src="/images/players/pajaroto.jpeg" alt="Daniel Fernández">
+      </a>
+      <a href="/jugador.html?id=8" class="players-grid__card">
+        <img class="players-grid__img" src="/images/players/chino.jpeg" alt="Marcos Regaño">
+      </a>
+      <a href="/jugador.html?id=9" class="players-grid__card">
+        <img class="players-grid__img" src="/images/players/rexus.jpeg" alt="Sergio Casado">
+      </a>
+    </div>
+  </section>
+
+  <!-- Último resultado -->
+  <section id="ultimo-resultado" class="last-result">
+    <h2 class="last-result__title">Último resultado</h2>
+
+    <div class="last-result__card">
+      <img class="last-result__img" src="/images/results/last-result.jpeg"
+        alt="Resultado Jornada 3: Empalme del Huerva 1 - 3 Desmadre FC">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__social">
+        <a class="footer__link" href="https://www.instagram.com/empalme.del.huerva/" target="_blank">
+          <svg class="footer__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+          </svg>
+        </a>
+
+        <a class="footer__link" href="https://www.mlasport.com/equipo/33974" target="_blank">
+          <svg class="footer__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M5.5 14.5v-5l2 2.5 2-2.5v5" />
+            <path d="M11.8 9.5v5h2.4" />
+            <path d="M16 14.5l1.5-5 1.5 5" />
+            <path d="M16.4 13.2h2.2" />
+          </svg> </a>
+      </div>
+
+      <p class="footer__copyright">© 2026 Empalme del Huerva</p>
+    </div>
+  </footer>
+</body>
+
+</html>
