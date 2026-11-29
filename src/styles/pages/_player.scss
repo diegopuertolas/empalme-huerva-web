@@ -1,0 +1,233 @@
+@use '../base/variables' as *;
+
+.header-detail {
+  display: flex;
+  justify-content: center;
+  padding: 0.5rem;
+
+  &__logo {
+    display: block;
+    width: 80px;
+    height: auto;
+  }
+}
+
+.player-detail {
+  margin: 0;
+  width: 100%;
+  max-width: 520px; 
+  height: 800px;
+  margin-inline: auto;
+  padding: 1.5rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+
+  &__img {
+    width: 100%;
+    max-width: 280px;
+    aspect-ratio: 3 / 4; 
+    
+    object-fit: cover;
+    object-position: top;
+    
+    border-radius: 12px;
+    border: 3px solid $secondary-color;
+    margin-bottom: 0.5rem;
+  }
+
+  &__fullname {
+    margin: 0;
+    
+    font-family: $title-font;
+    font-weight: $title-weight-bold;
+    font-size: $title-h1-size;
+    color: $white-neutral-color;
+    
+    text-align: center;
+  }
+
+  &__nickname {
+    margin: 0;
+    
+    font-family: $title-font;
+    font-weight: $title-weight-bold;
+    font-size: $title-h3-size;
+    color: $secondary-color;
+    
+    text-align: center;
+
+    &::before,
+    &::after {
+      content: '"';
+    }
+  }
+
+  &__meta {
+    width: 100%;
+    max-width: 300px;
+    
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    
+    justify-content: space-between;
+  }
+
+  &__position {
+    margin: 0;
+    padding: 0.5rem 1rem;
+    
+    font-family: $body-text-font;
+    color: $white-neutral-color;
+
+    text-align: center;
+
+    border: 1px solid $secondary-color;
+    border-radius: 6px;
+  }
+
+  &__number {
+    font-family: $title-font;
+    font-weight: $title-weight-bold;
+    font-size: 1.25rem;
+    color: $white-neutral-color;
+    
+    padding: 0.5rem 1rem;
+
+    border: 1px solid $secondary-color;
+    border-radius: 6px;
+    
+    &::before {
+      content: '';
+    }
+  }
+
+  &__description {
+    margin: 0;
+    padding: 0.75em;
+    
+    width: 100%;
+    font-family: $body-text-font;
+    color: $white-neutral-color;
+    text-align: center;
+    line-height: 1.5;
+    
+    border: 1px solid $secondary-color;
+    border-radius: 8px;
+  }
+
+  &__stats {
+    width: 100%;
+    
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+
+    padding: 1rem;
+  }
+
+  &__stat {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    gap: 0.5rem;
+    
+  }
+
+  &__stat-value {
+    font-family: $title-font;
+    font-weight: $title-weight-bold;
+    font-size: 1rem;
+    color: $secondary-color;
+  }
+
+  &__stat-label {
+    font-family: $body-text-font;
+    font-size: 1rem;
+    color: $white-neutral-color;
+  }
+
+  @media (min-width: $breakpoint-desktop) {
+    max-width: 1100px;
+    padding: 2rem 2rem 4rem;
+
+    display: grid;
+    grid-template-columns: 480px 1fr 150px;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "img name     meta"
+      "img nickname meta"
+      "img desc     ."
+      "img stats    .";
+    column-gap: 2.5rem;
+    row-gap: 1rem;
+    align-items: start;
+
+    &__img {
+      grid-area: img;
+      max-width: 100%;
+      margin-bottom: 0;
+    }
+
+    &__fullname {
+      grid-area: name;
+      text-align: left;
+      font-size: 2rem;
+    }
+
+    &__nickname {
+      grid-area: nickname;
+      text-align: left;
+      margin: 0;
+    }
+
+    &__meta {
+      grid-area: meta;
+      max-width: none;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.75rem;
+    }
+
+    &__number {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      border-radius: 10px;
+    }
+
+    &__position {
+      width: 100%;
+      padding: 0.6rem 0.75rem;
+    }
+
+    // Caja central de descripción
+    &__description {
+      grid-area: desc;
+      text-align: left;
+      min-height: 150px;
+      margin: 0.5rem 0;
+      padding: 1.25rem 1.5rem;
+    }
+
+    &__stats {
+      grid-area: stats;
+      grid-template-columns: 1fr;
+      max-width: 260px;
+      gap: 0.75rem;
+    }
+
+    &__stat {
+      justify-content: flex-start;
+      padding: 0.65rem 1rem;
+    }
+  }
+}
