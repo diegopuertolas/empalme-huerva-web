@@ -9,6 +9,12 @@
     display: block;
     width: 80px;
     height: auto;
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.4));
+    transition: transform 0.2s ease;
+
+    &:hover {
+      transform: scale(1.06);
+    }
   }
 }
 
@@ -28,13 +34,14 @@
   &__img {
     width: 100%;
     max-width: 340px;
-    aspect-ratio: 3 / 4; 
-    
+    aspect-ratio: 3 / 4;
+
     object-fit: cover;
     object-position: top;
-    
+
     border-radius: 12px;
     border: 3px solid $secondary-color;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
     margin-bottom: 0.5rem;
   }
 
@@ -83,27 +90,29 @@
   &__position {
     margin: 0;
     padding: 0.5rem 1rem;
-    
+
     font-family: $body-text-font;
     color: $white-neutral-color;
+    background-color: rgba(255, 255, 255, 0.04);
 
     text-align: center;
 
     border: 1px solid $secondary-color;
-    border-radius: 6px;
+    border-radius: 8px;
   }
 
   &__number {
     font-family: $title-font;
     font-weight: $title-weight-bold;
-    font-size: 1.25rem;
-    color: $white-neutral-color;
-    
+    font-size: 1.35rem;
+    color: $secondary-color;
+    background-color: rgba(255, 215, 0, 0.08);
+
     padding: 0.5rem 1rem;
 
     border: 1px solid $secondary-color;
-    border-radius: 6px;
-    
+    border-radius: 8px;
+
     &::before {
       content: '';
     }
@@ -111,16 +120,17 @@
 
   &__description {
     margin: 0;
-    padding: 0.75em;
-    
+    padding: 1rem 1.25rem;
+
     width: 100%;
     font-family: $body-text-font;
     color: $white-neutral-color;
+    background-color: rgba(255, 255, 255, 0.04);
     text-align: center;
-    line-height: 1.5;
-    
+    line-height: 1.6;
+
     border: 1px solid $secondary-color;
-    border-radius: 8px;
+    border-radius: 10px;
   }
 
   &__stats {
