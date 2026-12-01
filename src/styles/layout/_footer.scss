@@ -9,7 +9,7 @@
   border-top: 2px solid $secondary-color;
 
   &__container {
-    @include flex(column, $align: center, $gap: 1rem);
+    @include flex($direction: column, $align: center, $gap: 1rem);
   }
 
   &__social {

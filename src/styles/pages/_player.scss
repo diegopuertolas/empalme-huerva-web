@@ -25,7 +25,7 @@
   margin-top: auto;
   padding: 1.5rem;
 
-  @include flex(column, center, center, 1.25rem);
+  @include flex($direction: color, $justify: center, $align: center, $gap: 1.25rem);
 
   &__img {
     width: 100%;
@@ -168,6 +168,7 @@
 
     &__img {
       grid-area: img;
+      
       max-width: 100%;
       margin-bottom: 0;
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
@@ -175,62 +176,82 @@
 
     &__fullname {
       grid-area: name;
+      
       text-align: left;
       font-size: 2.25rem;
-      line-height: 1.15;
     }
 
     &__nickname {
       grid-area: nickname;
+      
       text-align: left;
-      font-size: 1.4rem;
-      margin-top: -0.5rem;
+      font-size: 1.5rem;
     }
 
     &__meta {
       grid-area: meta;
+      
       align-self: center;
+      
       max-width: none;
+      
       flex-direction: column;
       align-items: stretch;
+      
       gap: 0.75rem;
     }
 
     &__number {
       width: 100%;
-      aspect-ratio: 4 / 5;
+      
       @include flex($justify: center, $align: center);
+      
+      aspect-ratio: 4 / 5;
+      
       font-size: 4.5rem;
       line-height: 1;
       color: $secondary-color;
+      
       border: 2px solid $secondary-color;
       border-radius: 12px;
     }
 
     &__position {
       width: 100%;
+      
       padding: 0.75rem 1rem;
+      
       font-weight: 600;
+      
       border-radius: 8px;
     }
 
     &__description {
       grid-area: desc;
-      align-self: center;
+      
       @include flex($align: center);
-      text-align: left;
+      
+      align-self: center;
+      
       font-size: 1.15rem;
+      text-align: left;
       line-height: 1.65;
+      
       min-height: 220px;
+      
       margin: 0;
       padding: 1.5rem 1.75rem;
+      
       border-radius: 12px;
     }
 
     &__stats {
       grid-area: stats;
+      
       max-width: none;
+      
       padding: 0;
+      
       gap: 1.5rem;
     }
 
@@ -238,7 +259,9 @@
       flex: 1;
       flex-direction: column;
       gap: 0.25rem;
+      
       padding: 1rem 1.5rem;
+      
       border: 1px solid rgba(255, 215, 0, 0.45);
       border-radius: 12px;
     }
@@ -248,8 +271,7 @@
     }
 
     &__stat-label {
-      font-size: 0.9rem;
-      letter-spacing: 0.05em;
+      font-size: 1rem;
     }
   }
 }
