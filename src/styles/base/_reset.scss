@@ -21,7 +21,7 @@ body {
 body {
   min-height: 100dvh;
   
-  @include flex(column);
+  @include flex($direction: column);
   
   font-family: $body-text-font;
   color: $white-neutral-color;

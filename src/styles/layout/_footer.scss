@@ -3,9 +3,12 @@
 
 .footer {
   width: 100%;
+  
   margin-top: auto;
   padding: 1.25rem 1rem;
+  
   background-color: rgba(0, 0, 0, 0.2);
+  
   border-top: 2px solid $secondary-color;
 
   &__container {
@@ -18,7 +21,9 @@
 
   &__link {
     @include flex($justify: center, $align: center, $inline: true);
+    
     color: $white-neutral-color;
+    
     transition: color 0.2s ease, transform 0.2s ease;
 
     &:hover {
@@ -40,11 +45,12 @@
   }
 
   &__copyright {
-    margin: 0;
     font-family: $body-text-font;
     font-size: 0.95rem;
     color: rgba(255, 255, 255, 0.85);
     text-align: center;
+    
+    margin: 0;
   }
 
   @media (min-width: $breakpoint-desktop) {
