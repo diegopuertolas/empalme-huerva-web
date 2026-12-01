@@ -1,23 +1,6 @@
 @use '../base/variables' as *;
 @use '../base/mixins' as *;
 
-.header-detail {
-  @include flex($justify: center);
-  padding: 1rem;
-
-  &__logo {
-    display: block;
-    width: 80px;
-    height: auto;
-    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.4));
-    transition: transform 0.2s ease;
-
-    &:hover {
-      transform: scale(1.06);
-    }
-  }
-}
-
 .player-detail {
   width: 100%;
   max-width: 520px;
