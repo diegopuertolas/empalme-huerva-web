@@ -51,8 +51,7 @@
     padding: 1.25rem 2rem;
 
     &__container {
-      flex-direction: row-reverse;
-      justify-content: space-around;
+      @include flex($direction: row-reverse, $justify: space-around);
     }
   }
 }
