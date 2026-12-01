@@ -1,4 +1,5 @@
 @use './variables' as *;
+@use './mixins' as *;
 
 *,
 *::before,
@@ -20,8 +21,7 @@ body {
 body {
   min-height: 100dvh;
   
-  display: flex;
-  flex-direction: column;
+  @include flex(column);
   
   font-family: $body-text-font;
   color: $white-neutral-color;
