@@ -1,30 +1,29 @@
 @use '../base/variables' as *;
+@use '../base/mixins' as *;
 
 .footer {
   width: 100%;
+  
   margin-top: auto;
   padding: 1.25rem 1rem;
+  
   background-color: rgba(0, 0, 0, 0.2);
+  
   border-top: 2px solid $secondary-color;
 
   &__container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1rem;
+    @include flex($direction: column, $align: center, $gap: 1rem);
   }
 
   &__social {
-    display: flex;
-    align-items: center;
-    gap: 1.5rem;
+    @include flex($align: center, $gap: 1.5rem);
   }
 
   &__link {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+    @include flex($justify: center, $align: center, $inline: true);
+    
     color: $white-neutral-color;
+    
     transition: color 0.2s ease, transform 0.2s ease;
 
     &:hover {
@@ -46,19 +45,19 @@
   }
 
   &__copyright {
-    margin: 0;
     font-family: $body-text-font;
     font-size: 0.95rem;
     color: rgba(255, 255, 255, 0.85);
     text-align: center;
+    
+    margin: 0;
   }
 
   @media (min-width: $breakpoint-desktop) {
     padding: 1.25rem 2rem;
 
     &__container {
-      flex-direction: row-reverse;
-      justify-content: space-around;
+      @include flex($direction: row-reverse, $justify: space-around);
     }
   }
 }
